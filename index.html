@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Score Table</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="team" id="teamA">
+            <h2 id="teamNameA">TEAM A</h2>
+            <p id="scoreA">0</p>
+            <div class="scoreButtons">
+                <button onclick="decreaseScore(`A`)">-</button>
+                <button onclick="increaseScore(`A`)">+</button>
+            </div>
+            <button onclick="scorePrompt('A')">Score</button>
+            <button onclick="namePrompt('A')">Name</button>
+            <button id="resetButtonA">Reset</button>
+        </div>
+        <div class="team" id="teamB">
+            <h2 id="teamNameB">TEAM B</h2>
+            <p id="scoreB">0</p>
+            <div class="scoreButtons">
+                <button onclick="decreaseScore(`B`)">-</button>
+                <button onclick="increaseScore(`B`)">+</button>
+            </div>
+            <button onclick="scorePrompt('B')">Score</button>
+            <button onclick="namePrompt('B')">Name</button>
+            <button id="resetButtonB">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
